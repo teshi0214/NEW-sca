@@ -1,0 +1,23 @@
+google-adk
+google-cloud-aiplatform
+absl-py
+python-dotenv
+requests
+
+google-cloud-aiplatform[adk,agent_engines]
+beautifulsoup4
+lxml
+google-search-results
+pandas
+
+# PDF processing libraries
+PyPDF2>=3.0.1
+pdfplumber>=0.10.3
+
+# Gemini API for summarization
+google-genai
+
+# Visualization libraries
+matplotlib>=3.5.0
+networkx>=3.0
+seaborn>=0.12.0
